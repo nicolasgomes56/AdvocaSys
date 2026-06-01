@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- Diz para o compilador não procurar arquivos .cs -->
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <!-- Evita que ele tente empacotar isso como uma biblioteca NuGet -->
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Faz a sua IDE (Rider) enxergar todos os arquivos do React, mas ignora as pastas de build e dependências -->
+    <Content Include="**\*" Exclude="node_modules\**;dist\**;bin\**;obj\**" />
+  </ItemGroup>
+
+</Project>
