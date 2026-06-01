@@ -95,6 +95,7 @@ ClientBin/
 *.pfx
 *.publishsettings
 orleans.codegen.cs
+*.sql
 
 # OS-specific files
 .DS_Store
