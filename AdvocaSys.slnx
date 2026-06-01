@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AdvocaSys.Client/AdvocaSys.Client.csproj" />
+  <Project Path="AdvocaSys.Server/AdvocaSys.Server.csproj" />
+  <Project Path="AdvocaSys.Tests/AdvocaSys.Tests.csproj" />
+</Solution>
